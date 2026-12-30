@@ -1,20 +1,20 @@
 {
- "build": 7,
- "version": "0.6.0",
+ "build": 8,
+ "version": "0.7.0",
  "min_app": 3,
  "notes": [
-  "한국 4부에서 시작해 1부까지 승격하는 여러 시즌 진행을 넣었습니다",
-  "구단이 58곳으로 늘었습니다",
-  "경기 화면의 선수와 공을 입체 그림으로 바꿨습니다"
+  "1부부터 4부까지 모든 리그의 순위와 라운드별 경기 결과를 볼 수 있습니다",
+  "선수 시즌 이력과 선수 비교, 상대 구단 정보가 생겼습니다",
+  "후반전에는 진영을 바꿉니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5631108,
-  "sha256": "a7ce6a7515c8f459a6e9ac7efe7e8bdd4cf41846cdfc2a8a580b0b86c98c7d01"
+  "size": 5641796,
+  "sha256": "5db008c61e6d47969939ce75b44075590be8735a5f3860c481ecf910e2743d95"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 32066417,
-  "sha256": "2fd214d89bd53a543f25f28d326fa32d82a24a9d922a1587b48a74672ee3275e"
+  "size": 32078705,
+  "sha256": "3b4943414fb1c1700ea769586a4c02934f8bb967f53ccd20b1c79e281e5670b1"
  }
 }
