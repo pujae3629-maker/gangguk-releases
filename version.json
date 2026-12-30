@@ -1,21 +1,19 @@
 {
- "build": 24,
- "version": "0.15.1",
+ "build": 25,
+ "version": "0.15.2",
  "min_app": 3,
  "notes": [
-  "전술판에서 선수별 체력과 컨디션이 보입니다",
-  "체력 100 채우기 버튼이 생겼습니다",
-  "부상자는 후보에서 빠지고 복귀 예상 시기와 함께 따로 보입니다",
-  "소식 띠, 소속 표기, 세계 클럽 챔피언십, 득점 순위"
+  "득점 순위에 구단 이름이 크게 보입니다",
+  "전술판 체력과 컨디션, 체력 100 채우기, 부상자 명단"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5764752,
-  "sha256": "3d9c5879583a1f56611a5177cbec4b20488918dfc98c022391d427860515e9b8"
+  "size": 5764880,
+  "sha256": "29029316e477a956ddb0b3f85d6d91f4fd39043207a24d9fb6f41579d744cfec"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35587056,
-  "sha256": "e8849471b05ebfdd3c9bf92808861d2854b6595c78f4fc757ed21bd8991262c5"
+  "sha256": "da4d11865fff515d6776e1573405f30dab10bddc0bc5acc636beb379093b777a"
  }
 }
