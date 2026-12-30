@@ -1,20 +1,19 @@
 {
- "build": 15,
- "version": "0.12.0",
+ "build": 16,
+ "version": "0.12.1",
  "min_app": 3,
  "notes": [
-  "구단 이름 옆에 유니폼 색이 보입니다",
-  "경기 중 실시간 평점을 볼 수 있습니다",
-  "경기마다 MOM을 뽑고 이력을 남깁니다"
+  "앱이 갑자기 꺼져도 저장이 깨지지 않게 했습니다",
+  "이적 시장은 살 만한 소개 선수부터 보여 줍니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5701304,
-  "sha256": "01a9fc29ea106e82c5a83d8772b858e50c99fd5bdc09b687c8a8cecd26a4d296"
+  "size": 5701752,
+  "sha256": "1ff2bd944e8d4147aab072283950a45e2c4d81159d6c350b9b5e0ddad5949601"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35537836,
-  "sha256": "8026f46e17e0590aeb7329a43551efe8d4de681a71c7bd06f330e38eac95786f"
+  "sha256": "ac6a0976b374ad2dc5af89694241f33ad77ebd685743c889cfbc57ea9acba648"
  }
 }
