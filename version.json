@@ -1,20 +1,21 @@
 {
- "build": 26,
- "version": "0.15.3",
+ "build": 27,
+ "version": "0.16.0",
  "min_app": 3,
  "notes": [
-  "세계 순위에 국제대회 성적이 반영됩니다",
-  "득점 순위에 구단 이름이 크게 보입니다",
-  "전술판 체력과 컨디션, 체력 100 채우기, 부상자 명단"
+  "본부 정책이 20가지로 늘고 본부 투자 10가지가 생겼습니다",
+  "지역 사업이 10가지로 늘었습니다",
+  "경기 전에 상대 감독과 선수에 대한 인터뷰를 합니다",
+  "이벤트와 인터뷰 질문이 크게 늘었습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5765856,
-  "sha256": "0b190dbb422a317033d7edf62ce173d40bb67a9ef3acd79e7a4cce00c21c89ae"
+  "size": 5779584,
+  "sha256": "0b9fecde30fdebaa824b0c388962341dbe50aa84ba61546943cb355a5b4f82e2"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35591152,
-  "sha256": "58f84a2e3d2279a220aeede6c2a28a530f12c4bbfab5a28884d37ab45865779a"
+  "size": 35603440,
+  "sha256": "72adc3d81120eeed8d9a823f38c2c36c7de721464d5ab354c7d524073f59d42a"
  }
 }
