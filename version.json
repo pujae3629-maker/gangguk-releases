@@ -1,19 +1,19 @@
 {
- "build": 11,
- "version": "0.10.0",
+ "build": 12,
+ "version": "0.11.0",
  "min_app": 3,
  "notes": [
-  "보상형 광고가 들어갔습니다. 광고를 보려면 새 앱 파일로 다시 설치해야 합니다",
-  "하루 두 번 광고를 끝까지 보면 구단 자금을 받습니다"
+  "선수마다 슈팅, 패스 같은 세부 능력치가 생기고 경기를 뛰면 레벨이 오릅니다",
+  "대기만성형 같은 성장 유형과 성향, 발전 가능성이 선수마다 다릅니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5677720,
-  "sha256": "325eb1b234435b4459c72b76ab329d2c5db4f29efd63442ba6d81b85a2c1a96a"
+  "size": 5684168,
+  "sha256": "b3e6742fcb438ff7219899a2cab2b29064e50a8798c221c74857c63ef027d536"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35513260,
-  "sha256": "670a1ea93b91db26f6109f20f506930da0df26f562b9bf70e9f7ec1365417d00"
+  "size": 35521452,
+  "sha256": "47855bb4a3a3c11c86c80cfa70208c5d28a2af0805f75a4f16438d6f8850ff46"
  }
 }
