@@ -1,19 +1,21 @@
 {
- "build": 22,
- "version": "0.14.3",
+ "build": 23,
+ "version": "0.15.0",
  "min_app": 3,
  "notes": [
-  "전술판에 포지션 태그, 멀티 포지션과 포지션 전환",
-  "자격 시험에 최소 경기 수"
+  "화면 맨 위 빈 공간을 없애고 소식 띠를 넣었습니다",
+  "컵대회와 아시아 대회에서 구단 옆에 소속 리그와 나라를 표기합니다",
+  "대륙별 두 구단이 나오는 세계 클럽 챔피언십이 생겼습니다",
+  "순위 탭에 득점 순위가 생겼습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5756224,
-  "sha256": "78f0d7cf432cbfb4a9ee275ddbdaf4f613c634a9f1eb899892f54333cf248679"
+  "size": 5762288,
+  "sha256": "b32e3827764fd73cccfd9c35adf523a2dcec212367400445d49a2ce98f588a45"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35578864,
-  "sha256": "aa93083203d402b2a3706aa023ad63d2a4a2f734f199aaa4f038bbadb4890c64"
+  "size": 35587056,
+  "sha256": "8e886fa745281a6d957e8e3598eb841d119f159f0a530e152ef9c7ef6bf7632b"
  }
 }
