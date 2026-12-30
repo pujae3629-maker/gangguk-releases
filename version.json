@@ -1,21 +1,21 @@
 {
- "build": 23,
- "version": "0.15.0",
+ "build": 24,
+ "version": "0.15.1",
  "min_app": 3,
  "notes": [
-  "화면 맨 위 빈 공간을 없애고 소식 띠를 넣었습니다",
-  "컵대회와 아시아 대회에서 구단 옆에 소속 리그와 나라를 표기합니다",
-  "대륙별 두 구단이 나오는 세계 클럽 챔피언십이 생겼습니다",
-  "순위 탭에 득점 순위가 생겼습니다"
+  "전술판에서 선수별 체력과 컨디션이 보입니다",
+  "체력 100 채우기 버튼이 생겼습니다",
+  "부상자는 후보에서 빠지고 복귀 예상 시기와 함께 따로 보입니다",
+  "소식 띠, 소속 표기, 세계 클럽 챔피언십, 득점 순위"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5762288,
-  "sha256": "b32e3827764fd73cccfd9c35adf523a2dcec212367400445d49a2ce98f588a45"
+  "size": 5764752,
+  "sha256": "3d9c5879583a1f56611a5177cbec4b20488918dfc98c022391d427860515e9b8"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35587056,
-  "sha256": "8e886fa745281a6d957e8e3598eb841d119f159f0a530e152ef9c7ef6bf7632b"
+  "sha256": "e8849471b05ebfdd3c9bf92808861d2854b6595c78f4fc757ed21bd8991262c5"
  }
 }
