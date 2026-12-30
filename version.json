@@ -1,19 +1,20 @@
 {
- "build": 25,
- "version": "0.15.2",
+ "build": 26,
+ "version": "0.15.3",
  "min_app": 3,
  "notes": [
+  "세계 순위에 국제대회 성적이 반영됩니다",
   "득점 순위에 구단 이름이 크게 보입니다",
   "전술판 체력과 컨디션, 체력 100 채우기, 부상자 명단"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5764880,
-  "sha256": "29029316e477a956ddb0b3f85d6d91f4fd39043207a24d9fb6f41579d744cfec"
+  "size": 5765856,
+  "sha256": "0b190dbb422a317033d7edf62ce173d40bb67a9ef3acd79e7a4cce00c21c89ae"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35587056,
-  "sha256": "da4d11865fff515d6776e1573405f30dab10bddc0bc5acc636beb379093b777a"
+  "size": 35591152,
+  "sha256": "58f84a2e3d2279a220aeede6c2a28a530f12c4bbfab5a28884d37ab45865779a"
  }
 }
