@@ -1,18 +1,19 @@
 {
- "build": 4,
- "version": "0.3.1",
+ "build": 5,
+ "version": "0.4.0",
  "min_app": 3,
  "notes": [
-  "설치가 안 되던 문제를 고쳤습니다"
+  "앱 전체 디자인을 새로 바꿨습니다",
+  "리그를 14팀 세 바퀴 39라운드로 고쳤습니다. 스플릿은 없습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 1251440,
-  "sha256": "838f52d55e918047453953ea4667d890c874513c55e0872802f0daf1b390308d"
+  "size": 4753952,
+  "sha256": "2fdb26b9c96e600a2a6b561ce3138d104e64140fe29369fa74c389bad67e3961"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 27693020,
-  "sha256": "0ea1f97c6fc9242a866fa7d83a2a4e0695b7fac94dd0bce7a3067771134fb946"
+  "size": 31195759,
+  "sha256": "4bcfe633109b7651bda80210284c566b73107b8019195655666930b835ca414e"
  }
 }
