@@ -1,18 +1,20 @@
 {
- "build": 14,
- "version": "0.11.2",
+ "build": 15,
+ "version": "0.12.0",
  "min_app": 3,
  "notes": [
-  "실제 광고 계정이 연결되었습니다. 광고는 새 앱 파일로 설치해야 나옵니다"
+  "구단 이름 옆에 유니폼 색이 보입니다",
+  "경기 중 실시간 평점을 볼 수 있습니다",
+  "경기마다 MOM을 뽑고 이력을 남깁니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5684552,
-  "sha256": "1b8f0f7ac9ca8a3f830c065d6bfcec661839e9c5b62e2850e4fc82e2ad87ca3d"
+  "size": 5701304,
+  "sha256": "01a9fc29ea106e82c5a83d8772b858e50c99fd5bdc09b687c8a8cecd26a4d296"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35521452,
-  "sha256": "bb64b01181d811da4ad3c1ef50c6d496c511a5c94eb040e1bca46f6bd68d51aa"
+  "size": 35537836,
+  "sha256": "8026f46e17e0590aeb7329a43551efe8d4de681a71c7bd06f330e38eac95786f"
  }
 }
