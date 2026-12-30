@@ -1,20 +1,19 @@
 {
- "build": 10,
- "version": "0.9.0",
+ "build": 11,
+ "version": "0.10.0",
  "min_app": 3,
  "notes": [
-  "지도에서 지역을 누르면 그 지역 구단과 선수단을 볼 수 있습니다",
-  "지도자 자격이 오를수록 선수 정보가 더 많이 보입니다",
-  "지역의 중학교, 고등학교, 대학 훈련생을 살펴보고 입단을 제안할 수 있습니다"
+  "보상형 광고가 들어갔습니다. 광고를 보려면 새 앱 파일로 다시 설치해야 합니다",
+  "하루 두 번 광고를 끝까지 보면 구단 자금을 받습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5675568,
-  "sha256": "bb19d2949a5c93c16f703a9f8e0af6224b244f2d0a846c5963e290444ded9200"
+  "size": 5677720,
+  "sha256": "325eb1b234435b4459c72b76ab329d2c5db4f29efd63442ba6d81b85a2c1a96a"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 32099467,
-  "sha256": "c16b34a4694c65730e31bf140dae8c3e0d94e69cd7f599137420d379d7b8e5c3"
+  "size": 35513260,
+  "sha256": "670a1ea93b91db26f6109f20f506930da0df26f562b9bf70e9f7ec1365417d00"
  }
 }
