@@ -1,0 +1,21 @@
+{
+ "build": 3,
+ "version": "0.3.0",
+ "min_app": 3,
+ "notes": [
+  "선수가 달리고 차는 새 2D 경기와 골 다시 보기",
+  "대형 5가지와 끌어서 배치하는 전술판",
+  "선수 얼굴, 등번호, 평점 기록",
+  "자동 업데이트"
+ ],
+ "pck": {
+  "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
+  "size": 1251744,
+  "sha256": "b652088b79af4e5c538502b373ab507f9e5a8c4e7bcabe570a80495c007c7fb9"
+ },
+ "apk": {
+  "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
+  "size": 27693020,
+  "sha256": "1490854a0f397936f95b5f9ed237cba08e58d49b8b515f177914df07d1b12808"
+ }
+}
