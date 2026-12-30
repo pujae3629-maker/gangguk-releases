@@ -1,19 +1,18 @@
 {
- "build": 12,
- "version": "0.11.0",
+ "build": 13,
+ "version": "0.11.1",
  "min_app": 3,
  "notes": [
-  "선수마다 슈팅, 패스 같은 세부 능력치가 생기고 경기를 뛰면 레벨이 오릅니다",
-  "대기만성형 같은 성장 유형과 성향, 발전 가능성이 선수마다 다릅니다"
+  "경기 결과의 점수를 한가운데로 맞췄습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5684168,
-  "sha256": "b3e6742fcb438ff7219899a2cab2b29064e50a8798c221c74857c63ef027d536"
+  "size": 5684472,
+  "sha256": "ad56b7fb27402f7ff4db12312d73201abbfe7c8d29d15e2c0c997d94f2bca6be"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35521452,
-  "sha256": "47855bb4a3a3c11c86c80cfa70208c5d28a2af0805f75a4f16438d6f8850ff46"
+  "sha256": "80a0d30fda58803e0d009d2bc68984a390af0a4ddc581a3178ffb985ad8f751c"
  }
 }
