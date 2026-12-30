@@ -1,21 +1,20 @@
 {
- "build": 9,
- "version": "0.8.0",
+ "build": 10,
+ "version": "0.9.0",
  "min_app": 3,
  "notes": [
-  "이적 시장이 전 세계 200여 명 조회로 넓어졌습니다",
-  "쉬지 않고 뛴 선수는 체력과 컨디션 회복이 더뎌집니다",
-  "해외 전지훈련을 떠날 때 세계지도에서 비행기로 이동합니다",
-  "모든 부의 순위와 경기 결과, 선수 이력과 비교를 볼 수 있습니다"
+  "지도에서 지역을 누르면 그 지역 구단과 선수단을 볼 수 있습니다",
+  "지도자 자격이 오를수록 선수 정보가 더 많이 보입니다",
+  "지역의 중학교, 고등학교, 대학 훈련생을 살펴보고 입단을 제안할 수 있습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5673568,
-  "sha256": "f58bfb05fd69f486ee888d1e2359fd9ea6cd75236c55346c7da5c1c3fcb594d3"
+  "size": 5675568,
+  "sha256": "bb19d2949a5c93c16f703a9f8e0af6224b244f2d0a846c5963e290444ded9200"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 32095371,
-  "sha256": "d2873aee0cb408c6b71854d0cbde4aab3c681c988e57527420d50b77ad615449"
+  "size": 32099467,
+  "sha256": "c16b34a4694c65730e31bf140dae8c3e0d94e69cd7f599137420d379d7b8e5c3"
  }
 }
