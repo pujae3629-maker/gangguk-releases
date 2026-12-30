@@ -1,19 +1,19 @@
 {
- "build": 21,
- "version": "0.14.2",
+ "build": 22,
+ "version": "0.14.3",
  "min_app": 3,
  "notes": [
-  "전술판에 포지션 태그",
-  "다른 자리 10경기로 멀티 포지션과 포지션 전환"
+  "전술판에 포지션 태그, 멀티 포지션과 포지션 전환",
+  "자격 시험에 최소 경기 수"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5755728,
-  "sha256": "16417e762e78070cd7eec50f1126eff6d00225197649910834af4da3ddfcda53"
+  "size": 5756224,
+  "sha256": "78f0d7cf432cbfb4a9ee275ddbdaf4f613c634a9f1eb899892f54333cf248679"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35578864,
-  "sha256": "2c3dff2ce864157acd9ecdd3718548ab6d659dcb1a9fad0a9cafcb64931e4485"
+  "sha256": "aa93083203d402b2a3706aa023ad63d2a4a2f734f199aaa4f038bbadb4890c64"
  }
 }
