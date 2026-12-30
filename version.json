@@ -1,20 +1,18 @@
 {
- "build": 19,
- "version": "0.14.0",
+ "build": 20,
+ "version": "0.14.1",
  "min_app": 3,
  "notes": [
-  "1부에서 4부까지 함께 뛰는 전국컵",
-  "아시아 챔피언스컵과 아시아 10개 나라 구단",
-  "메뉴 버튼과 뒤로 버튼"
+  "선수 비교에 선발과 후보 표시, 교체 버튼"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5752288,
-  "sha256": "23ea0a6c9019a9be54a52faa3cb855849ebb55acfdfbe78f4a4b9c2d846e7d46"
+  "size": 5753632,
+  "sha256": "c3bdaeb20793ac98499258e7b80e4360ed635189a7253516c4cbe9402381b5ad"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35574768,
-  "sha256": "d69ca2441236f1de3f20877bc1783fb19cd9698c04e0b204c06cb400f487353e"
+  "size": 35578864,
+  "sha256": "31a030ed83f4ac1de7ea62d39c753c2459bc4a85a5a7171006a9fb1a5b446fd5"
  }
 }
