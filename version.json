@@ -1,19 +1,20 @@
 {
- "build": 5,
- "version": "0.4.0",
+ "build": 6,
+ "version": "0.5.0",
  "min_app": 3,
  "notes": [
+  "경기 화면의 선수와 공을 블렌더로 만든 입체 그림으로 바꿨습니다",
   "앱 전체 디자인을 새로 바꿨습니다",
-  "리그를 14팀 세 바퀴 39라운드로 고쳤습니다. 스플릿은 없습니다"
+  "리그를 14팀 세 바퀴 39라운드로 고쳤습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 4753952,
-  "sha256": "2fdb26b9c96e600a2a6b561ce3138d104e64140fe29369fa74c389bad67e3961"
+  "size": 5607708,
+  "sha256": "3d0eb18e0c89ff2a62f1baad2130f979dd5f69f30867939ef674fd06496f6961"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 31195759,
-  "sha256": "4bcfe633109b7651bda80210284c566b73107b8019195655666930b835ca414e"
+  "size": 32058157,
+  "sha256": "3f8dcf34c06dbb569593767dbffc04e6b991e25cd2d36cb57db0e1605baec875"
  }
 }
