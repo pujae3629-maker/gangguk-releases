@@ -1,20 +1,22 @@
 {
- "build": 17,
- "version": "0.12.2",
+ "build": 18,
+ "version": "0.13.0",
  "min_app": 3,
  "notes": [
-  "선수를 직접 이적시켜 자금을 만들 수 있습니다",
-  "3부 우승팀은 프로 자격을 갖추면 바로 승격합니다",
-  "프로 자격 자금이 3억 원으로 내려갔습니다"
+  "저장 칸 5개",
+  "감독 계약과 해임, 사임 뒤 빈 구단 지원",
+  "본부장 선거와 엔딩",
+  "세계 구단 순위",
+  "대형 13가지, 선수 자리 옮기기, 전술 칸 3개"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5702984,
-  "sha256": "0dac0d1b2fc709465cc179adab71fb8e6cdf8cb30fa61bd7f490b85699665814"
+  "size": 5732656,
+  "sha256": "440e2ce541107d34a1977132df428f7138c7bb4279cad4dde3a0cb37fbf89661"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35537836,
-  "sha256": "db0b19226ea5f59c8105a229663ac6b7409a1149e4c969d6fa009713328e6cd3"
+  "size": 35562480,
+  "sha256": "a0496d732b4e35fcfc4115836104bedc4de5fa14bf63a5705a96019f8e708e59"
  }
 }
