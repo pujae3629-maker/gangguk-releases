@@ -1,20 +1,21 @@
 {
- "build": 8,
- "version": "0.7.0",
+ "build": 9,
+ "version": "0.8.0",
  "min_app": 3,
  "notes": [
-  "1부부터 4부까지 모든 리그의 순위와 라운드별 경기 결과를 볼 수 있습니다",
-  "선수 시즌 이력과 선수 비교, 상대 구단 정보가 생겼습니다",
-  "후반전에는 진영을 바꿉니다"
+  "이적 시장이 전 세계 200여 명 조회로 넓어졌습니다",
+  "쉬지 않고 뛴 선수는 체력과 컨디션 회복이 더뎌집니다",
+  "해외 전지훈련을 떠날 때 세계지도에서 비행기로 이동합니다",
+  "모든 부의 순위와 경기 결과, 선수 이력과 비교를 볼 수 있습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5641796,
-  "sha256": "5db008c61e6d47969939ce75b44075590be8735a5f3860c481ecf910e2743d95"
+  "size": 5673568,
+  "sha256": "f58bfb05fd69f486ee888d1e2359fd9ea6cd75236c55346c7da5c1c3fcb594d3"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 32078705,
-  "sha256": "3b4943414fb1c1700ea769586a4c02934f8bb967f53ccd20b1c79e281e5670b1"
+  "size": 32095371,
+  "sha256": "d2873aee0cb408c6b71854d0cbde4aab3c681c988e57527420d50b77ad615449"
  }
 }
