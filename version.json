@@ -1,19 +1,18 @@
 {
- "build": 29,
- "version": "0.16.2",
+ "build": 30,
+ "version": "0.16.3",
  "min_app": 3,
  "notes": [
-  "앱을 켜면 OB Studio 시작 화면이 나옵니다",
-  "예산과 자금을 내림해서 보여 줍니다"
+  "OB Studio 시작 화면이 새 버전 확인보다 먼저 나옵니다 (새 설치 파일부터)"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5802460,
-  "sha256": "ff40fbde0347fbccb4da24938641b60f6b5e9aa1e02e54ff11796b2674c42440"
+  "size": 5803596,
+  "sha256": "dddc754d5500eaf862c4d24d0428b55b95dee3c4cb480d90f4b4709a38181c79"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35628213,
-  "sha256": "8c7f51e2028393e1cd939f280a8d35a26c6061d176c93c24b974772b17697983"
+  "sha256": "6ed21b13b16960b8339914eba76aa9b78adc7ab83ddb09fea65d700524d83e96"
  }
 }
