@@ -1,18 +1,20 @@
 {
- "build": 32,
- "version": "0.17.0",
+ "build": 33,
+ "version": "0.18.0",
  "min_app": 4,
  "notes": [
-  "우승하면 트로피와 불꽃, 색종이, 팡파르가 나오는 세리머니가 열립니다"
+  "국가대표 대회가 시즌 중에 열립니다: 친선 경기, 아시아 선수권, 세계 종합 대회, 4년차마다 세계 선수권",
+  "구단 성적이 좋으면 대표팀 감독 제안이 옵니다",
+  "대표팀 감독이 되면 국내 1~4부와 해외파 선수 중에서 23명을 직접 뽑습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5849604,
-  "sha256": "4c07cab017952a42d79a658c4340c074fae910516934d13659395bb3490c8e36"
+  "size": 5872856,
+  "sha256": "235b55d6b12cc72c664535bc36d6a47f21a5016de44adec6532f33e21c3335c3"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35673611,
-  "sha256": "ef35682ca9ba2e932336eebdae214e0440b0c89463d6f1dae88b2446f873be73"
+  "size": 35698328,
+  "sha256": "46cb656a98ce8104546b396d3c63f40fcbe0da7a4cd2d7bcf4600c9e44027789"
  }
 }
