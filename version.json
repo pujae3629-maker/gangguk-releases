@@ -1,20 +1,20 @@
 {
- "build": 34,
- "version": "0.18.1",
+ "build": 35,
+ "version": "0.18.2",
  "min_app": 4,
  "notes": [
+  "정책과 본부 투자 버튼이 예산이 모자라면 똑같이 꺼집니다",
   "목록이 긴 창에서도 아래 버튼이 항상 보입니다",
-  "메뉴에 개인정보처리방침 링크가 생겼습니다",
-  "대표팀 경기에서 다친 선수가 선발에 남던 문제를 고쳤습니다"
+  "메뉴에 개인정보처리방침 링크가 생겼습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5873768,
-  "sha256": "e594d75f3f0b834b856c2dd9ac5d58380c24dd8f9860eca0baf0d180410f2d0f"
+  "size": 5873720,
+  "sha256": "efacde80b1640f146c68c96e78526c248757fc83476306bcf245039aa7b3427c"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35698328,
-  "sha256": "88cc7f10ed5a263c353d4199117045e589402080059cb342444d5e5bf735dc45"
+  "sha256": "e17f677370bce8366a55e903e12166c11554655b24c8d6f4ec7c270ac0e9dd3c"
  }
 }
