@@ -1,19 +1,19 @@
 {
- "build": 37,
- "version": "0.18.4",
+ "build": 38,
+ "version": "0.18.5",
  "min_app": 4,
  "notes": [
-  "앱 아이콘을 새로 다듬었습니다",
-  "시험용 설치 파일에서는 시험 광고만 나옵니다"
+  "광고 동의창을 넣었습니다 (필요한 지역에서만 뜹니다)",
+  "앱 아이콘을 새로 다듬었습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5921656,
-  "sha256": "33dd627869b8f1f913731b0d543719ffc12bf78ac5a401f0a58750383bbad56e"
+  "size": 5922104,
+  "sha256": "5cd4a4936984f35fb58fd4355564f56807e1c15376e2a8b74c5efee295a254eb"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35763864,
-  "sha256": "08cf2124b7bba3d3772032b2072ac104306500a296504e08a0b47ed5a7ff04dc"
+  "sha256": "02049c4bbecea277b9b0ee66e8c86b08f038fc891421eb37aaa349cde649e202"
  }
 }
