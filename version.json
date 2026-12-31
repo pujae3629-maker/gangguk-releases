@@ -1,19 +1,19 @@
 {
- "build": 28,
- "version": "0.16.1",
+ "build": 29,
+ "version": "0.16.2",
  "min_app": 3,
  "notes": [
-  "예산과 자금을 내림해서 보여 주고, 모자랄 때 얼마가 모자란지 알려 줍니다",
-  "본부 정책과 투자, 경기 전 인터뷰, 이벤트 확대"
+  "앱을 켜면 OB Studio 시작 화면이 나옵니다",
+  "예산과 자금을 내림해서 보여 줍니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5780016,
-  "sha256": "4d58b6ee72cf146f26cfa4617be2d6b161d038054ef7d73d172278f803f13f41"
+  "size": 5802460,
+  "sha256": "ff40fbde0347fbccb4da24938641b60f6b5e9aa1e02e54ff11796b2674c42440"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35603440,
-  "sha256": "7ec794a159000653ac699bbaefa08527f4d1676c6da0a0d0649802727c0ea7c8"
+  "size": 35628213,
+  "sha256": "8c7f51e2028393e1cd939f280a8d35a26c6061d176c93c24b974772b17697983"
  }
 }
