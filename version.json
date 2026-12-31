@@ -1,19 +1,18 @@
 {
- "build": 31,
- "version": "0.16.4",
+ "build": 32,
+ "version": "0.17.0",
  "min_app": 4,
  "notes": [
-  "설치 파일을 새로 받아야 하는 업데이트입니다",
-  "앱을 켜면 OB Studio 시작 화면이 가장 먼저 나옵니다"
+  "우승하면 트로피와 불꽃, 색종이, 팡파르가 나오는 세리머니가 열립니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5803612,
-  "sha256": "119cb538f189cfa121c5212e44d14f6b1b5fccd0cc522461e0dae5ced195a1b8"
+  "size": 5849604,
+  "sha256": "4c07cab017952a42d79a658c4340c074fae910516934d13659395bb3490c8e36"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35628213,
-  "sha256": "b9574a17af9ca42d9b4b8d2aa969876c24c57758f070692562508451aa8b833b"
+  "size": 35673611,
+  "sha256": "ef35682ca9ba2e932336eebdae214e0440b0c89463d6f1dae88b2446f873be73"
  }
 }
