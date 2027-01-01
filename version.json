@@ -1,19 +1,22 @@
 {
- "build": 38,
- "version": "0.18.5",
+ "build": 39,
+ "version": "0.19.0",
  "min_app": 4,
  "notes": [
-  "광고 동의창을 넣었습니다 (필요한 지역에서만 뜹니다)",
-  "앱 아이콘을 새로 다듬었습니다"
+  "상세 포지션이 생겼습니다 (CB, LB, CM, CAM, LW, CF 등)",
+  "승강 결정전에서 이긴 팀이 강등되던 문제를 고쳤습니다",
+  "본부 투자는 3시즌 동안 이어지고 다시 투자할 수 있습니다",
+  "후보가 많으면 전술판을 아래로 넘겨 봅니다",
+  "훈련생 목록에 영입 가능 보기가 생겼습니다"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5922104,
-  "sha256": "5cd4a4936984f35fb58fd4355564f56807e1c15376e2a8b74c5efee295a254eb"
+  "size": 5926920,
+  "sha256": "167d830c4e853e200ff411cb9b5132f09f0018d04af0edff6ae69772e406a1c7"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
-  "size": 35763864,
-  "sha256": "02049c4bbecea277b9b0ee66e8c86b08f038fc891421eb37aaa349cde649e202"
+  "size": 35767960,
+  "sha256": "a6d82ae5219538c9536bbe135354797958d3b53bd4a69988c7c2723538ce81ce"
  }
 }
