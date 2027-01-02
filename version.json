@@ -1,22 +1,19 @@
 {
- "build": 39,
- "version": "0.19.0",
+ "build": 40,
+ "version": "0.19.1",
  "min_app": 4,
  "notes": [
-  "상세 포지션이 생겼습니다 (CB, LB, CM, CAM, LW, CF 등)",
-  "승강 결정전에서 이긴 팀이 강등되던 문제를 고쳤습니다",
-  "본부 투자는 3시즌 동안 이어지고 다시 투자할 수 있습니다",
-  "후보가 많으면 전술판을 아래로 넘겨 봅니다",
-  "훈련생 목록에 영입 가능 보기가 생겼습니다"
+  "전술판에서 선발과 후보 모두 포지션 색으로 구분됩니다",
+  "상세 포지션이 생겼습니다 (CB, LB, CM, CAM, LW, CF 등)"
  ],
  "pck": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.pck",
-  "size": 5926920,
-  "sha256": "167d830c4e853e200ff411cb9b5132f09f0018d04af0edff6ae69772e406a1c7"
+  "size": 5926984,
+  "sha256": "c048d66c75ff60f50441e898fbf33b75b2ceca7e9e880b11399b2f17755c6fc5"
  },
  "apk": {
   "url": "https://raw.githubusercontent.com/pujae3629-maker/gangguk-releases/main/gangguk.apk",
   "size": 35767960,
-  "sha256": "a6d82ae5219538c9536bbe135354797958d3b53bd4a69988c7c2723538ce81ce"
+  "sha256": "2c76fba76deef76d10f1aa3440b8425823a33cb59368e91b30e29412c7b3734a"
  }
 }
